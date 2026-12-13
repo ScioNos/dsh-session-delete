@@ -46,7 +46,7 @@ dsh plugin remove dsh-plugin-session-delete
 
 ## 兼容性
 
-- DSH `>=0.2.1-rc.1 <0.3.0-0`
+- DSH `0.3.0-rc.1`，使用 JSONL 会话存储
 - 仅 Web 客户端（`dsh.client.platform: "web"`）
 - Node.js `>=20`
 

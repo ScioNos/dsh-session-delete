@@ -46,7 +46,7 @@ dsh plugin remove dsh-plugin-session-delete
 
 ## Compatibilité
 
-- DSH `>=0.2.1-rc.1 <0.3.0-0`
+- DSH `0.3.0-rc.1` avec le stockage de sessions JSONL
 - Client web uniquement (`dsh.client.platform: "web"`)
 - Node.js `>=20`
 
